@@ -63,12 +63,6 @@ LUXORA-LIVING/
 - CSS3
 - JavaScript (ES6)
 
----
-
-# 📸 Preview
-
-> Add your screenshots here.
-
 ```
 Home Page.png
 Collections.png

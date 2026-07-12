@@ -1,51 +1,58 @@
 <div align="center">
 
+<img src="Images/logo.png" width="120" alt="LUXORA LIVING Logo">
+
 # 🏡 LUXORA LIVING
 
 ### *Where Luxury Feels Like Home*
 
-A premium, modern, and elegant Home Decor website designed with a luxury aesthetic, smooth animations, and a fully responsive user experience.
+A premium home décor website featuring luxury interiors, elegant furniture collections, and a modern responsive user experience.
 
-<img src="Images/logo.png" width="120">
+<br>
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Responsive-✔-success?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/Responsive-100%25-success?style=for-the-badge)
 
 </div>
 
 ---
 
-# ✨ Overview
+# ✨ About
 
-**LUXORA LIVING** is a premium home décor website crafted to showcase luxury furniture and interior collections through a clean, elegant, and modern interface.
-
-Designed as a **portfolio-quality frontend project**, it combines refined UI, smooth interactions, and responsive layouts to deliver a high-end browsing experience.
+**LUXORA LIVING** is a premium frontend website inspired by luxury interior design brands. The project focuses on elegant UI/UX, modern layouts, smooth interactions, and a clean shopping experience for high-end home décor products.
 
 ---
 
 # 🌟 Features
 
-- 🏠 Premium Landing Page
-- 🎨 Luxury UI/UX Design
-- 📱 Fully Responsive
-- 🛋️ Featured Collections
-- ❤️ Wishlist
+- 🏠 Elegant Landing Page
+- 🛋️ Premium Furniture Collections
 - 🛒 Shopping Cart
+- ❤️ Wishlist
 - 🔍 Product Search
 - 🏷️ Product Categories
-- ⭐ Product Details
+- 📱 Fully Responsive Design
 - ✨ Smooth Animations
+- 🎨 Luxury Color Palette
 - 📩 Newsletter Section
 - 📞 Contact Form
-- ⬆️ Back To Top Button
+- ⬆️ Back to Top Button
 
 ---
 
-# 📂 Project Structure
+# 🛠️ Technologies
 
-```
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript (ES6)
+
+---
+
+# 📁 Project Structure
+
+```text
 LUXORA-LIVING/
 │
 ├── Images/
@@ -57,43 +64,39 @@ LUXORA-LIVING/
 
 ---
 
-# 🛠️ Built With
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
-
-```
-Home Page.png
-Collections.png
-Products.png
-Product Details.png
-About.png
-Contact.png
-Mobile View.png
-
----
-
 # 🚀 Getting Started
 
-1. Download or Clone the repository.
-2. Open the project folder.
-3. Double-click **index.html**
-4. Enjoy the experience.
+```bash
+git clone https://github.com/Maria-Tariq540/LUXORA-LIVING.git
+```
+
+Open **index.html** in your browser.
 
 ---
 
-# 👨‍💻 Author
+# 🎯 Highlights
+
+- ✨ Luxury-inspired interface
+- 🎨 Clean & modern UI
+- 📱 Mobile-first responsive layout
+- ⚡ Fast loading performance
+- 💎 Portfolio-ready design
+- 🧩 Clean and organized code
+
+---
+
+# 👩‍💻 Author
 
 **Maria Tariq**
 
-IT Student • Frontend Developer • Cyber Security Enthusiast
+**Information Technology Student**  
+Frontend Developer • Cyber Security Enthusiast
 
 ---
 
 <div align="center">
 
-### ⭐ If you like this project, don't forget to leave a Star!
+### ⭐ If you like this project, consider giving it a Star!
 
 **Made with ❤️ for my Portfolio**
 
